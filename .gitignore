@@ -1,0 +1,31 @@
+# build outputs
+build/
+dist/
+*.o
+*.ll
+*.s
+
+# binaries / large payloads
+*.apk
+*.zip
+magiskbin/
+platform-tools/
+third_party/
+
+# runtime artifacts
+logs/
+live_sessions/
+keeper*.log
+keeper*.state
+chain*.log
+*.receipt.txt
+
+# kernel images / firmware
+*.img
+*.bin
+update*.zip
+UPDATE.APP
+
+# os junk
+Thumbs.db
+.DS_Store

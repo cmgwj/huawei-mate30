@@ -1,0 +1,65 @@
+# PRE-UPGRADE BASELINE (TAS-AL00)
+captured=
+2026-12-06 10:20:22
+
+## device fingerprint
+
+=== collected_at ===
+Sun Dec  6 10:20:21 CST 2026
+=== device ===
+TAS-AL00 3.0.0.305(C00E300R5P8)
+103.0.0.305C00
+HUAWEI/TAS-AL00/HWTAS:12/HUAWEITAS-AL00/103.0.0.305C00:user/release-keys
+TAS-AL00
+12
+31
+
+1
+=== kernel ===
+Linux localhost 5.10.43 #1 SMP PREEMPT Thu Jul 6 20:20:35 CST 2023 aarch64
+Linux version 5.10.43 (HarmonyOS@localhost) (Android (7485623, based on r416183b1) clang version 12.0.7 (https://android.googlesource.com/toolchain/llvm-project c935d99d7cf2016289302412d708641d52d2f7ee), LLD 12.0.7 (/buildbot/src/android/llvm-r416183/out/llvm-project/lld c935d99d7cf2016289302412d708641d52d2f7ee)) #1 SMP PREEMPT Thu Jul 6 20:20:35 CST 2023
+=== boot ===
+<BOOT_ID>
+=== selinux ===
+11512=== config ===
+CONFIG_SLAB_FREELIST_HARDENED=y
+CONFIG_ARM64_VA_BITS=39
+CONFIG_RANDOMIZE_BASE=y
+CONFIG_CFI_CLANG=y
+CONFIG_MODVERSIONS=y
+CONFIG_MODULE_SIG_FORCE=y
+CONFIG_MODULE_SIG_ALL=y
+CONFIG_ASHMEM=y
+CONFIG_HARDENED_USERCOPY=y
+=== perf ===
+-1
+=== tracefs ===
+-rw-rw-rw- 1 root root 0 2026-12-06 09:18 /sys/kernel/tracing/tracing_on
+-r--r--r-- 1 root root 0 1970-01-01 08:00 /sys/kernel/tracing/events/sched/sched_blocked_reason/format
+=== ashmem ===
+crw-rw-rw- 1 root root 10, 118 2026-12-06 09:18 /dev/ashmem
+=== kallsyms ===
+ 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30 30
+ 20 54 20 5f 70 72 6f 74 65 63 74 5f 73 74 61 72
+=== cpuinfo ===
+8
+=== loadavg ===
+44.80 44.88 43.75 1/5665 22348
+=== end ===
+
+## known-good text-relative offsets for THIS build
+selinux_state      = text + 0x03d70e00
+selinux_avc        = text + 0x03d6f5b8
+audit_initialized  = text + 0x03d51540
+state.policy field = state + 0x58
+scratch page       = text + 0x0410a000 (init_pg_end.._end, 6 pages, all zero)
+permissive_map     = policy + 0x238 (maps) / +0x240 (highbit)
+policydb copy      = policy + 0x008 .. +0x800
+nprim              = 3365
+shell SID (this boot) = 1900
+text_base (this boot) = 0xffffffe8d2880000
+
+## local kernel image
+image=analysis\scratch\kernel_image.bin
+size=71125692
+sha256=98B876FE6C5B05A1C8012005598716E15E2F580AFCCDE26BAF3C3C52931F6B93

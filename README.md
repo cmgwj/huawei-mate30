@@ -1,3 +1,5 @@
+> **多机型版本说明（2026-12-30）**：本仓库是 2026-12-06 的 TAS-AL00 快照。当前 10 版本设备工具箱覆盖 **TAS-AL00 / NOH-AN80 / DCO-AL00**，见 https://github.com/cmgwj/TAS305-GhostLock-TempRoot （Release: toolbox-20261230-10ver）。
+
 # TAS-AL00 临时 Root 研究工具链（CVE-2026-43499 / GhostLock 链）
 
 华为 Mate 30（TAS-AL00 / Kirin 990）上的**临时（boot 级、内存态）root** 研究工具链：
